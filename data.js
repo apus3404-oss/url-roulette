@@ -8,6 +8,12 @@ const websites = [
         category: "art"
     },
     {
+        title: "WebGPU storm clouds",
+        url: "https://anriku-ventures.github.io/webgpu-storm-clouds/",
+        description: "Contains lightning flashes. Pick a sky and pause the storm. Animation requires WebGPU.",
+        category: "art"
+    },
+    {
         title: "The Useless Web",
         url: "https://theuselessweb.com/",
         description: "Takes you to random useless but entertaining websites. Meta-roulette!",
