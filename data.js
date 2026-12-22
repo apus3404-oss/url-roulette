@@ -1014,6 +1014,12 @@ const websites = [
 
     // EVEN MORE GAMES
     {
+        title: "Catplay - Pet Your Own Cat",
+        url: "https://catplay.games/#your-cat",
+        description: "Turn a photo of your cat into a game. Scratch a favorite spot to make hearts float up.",
+        category: "games"
+    },
+    {
         title: "Townscaper",
         url: "https://oskarstalberg.com/Townscaper/",
         description: "Build beautiful tiny towns. No goals, just creative building.",
